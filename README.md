@@ -1,6 +1,6 @@
 # AutoEdge (VA Agent)
 
-AutoEdge turns a natural-language request about a traffic video into an analytics pipeline for an NVIDIA Jetson. It extracts the task and latency target, reads the device state, ranks models using a latency knowledge base, and asks an LLM to plan the pipeline and generate Python. It executes and validates each step on the Jetson and can request a repair when a step fails.
+AutoEdge turns a natural-language request about a traffic video into an analytics pipeline for edge devices (NVIDIA Jetson as an example here). It extracts the task and latency target, reads the device state, ranks models using a latency knowledge base, and asks an LLM to plan the pipeline and generate Python. It executes and validates each step on the Jetson and can request a repair when a step fails.
 
 ## Repository structure
 
