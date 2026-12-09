@@ -1,0 +1,11 @@
+task,query,required_latency
+detection,"Highlight all cars, buses, and trucks in camera c102, required_latency: 35ms",35
+detection,"Detect vehicles in camera c102 and return JSON results, required_latency: 39ms",39
+detection,"Help me detect all vehicles in camera c102, required_latency: 46ms",46
+detection,"Detect vehicles in c102 and return their bounding boxes and scores, required_latency: 43ms",43
+detection,"Detect vehicles in c102 and report bounding boxes per frame, required_latency: 39ms",39
+detection,"Recognize and localize vehicles in c102, required_latency: 57ms",57
+detection,"Detect vehicles from the c102 camera stream, required_latency: 35ms",35
+detection,"Detect all road vehicles in c102, required_latency: 35ms",35
+detection,"Find cars and trucks in camera c102, required_latency: 35ms",35
+detection,"Detect vehicles in c102 and return a structured list, required_latency: 47ms",47

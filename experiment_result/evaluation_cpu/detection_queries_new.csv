@@ -1,0 +1,51 @@
+task,query,required_latency
+detection,"Find all vehicles present in c102, required_latency: 2953ms",2953
+detection,"Run vehicle detection on c102, required_latency: 2445ms",2445
+detection,"Detect vehicles in c102 and return a structured list, required_latency: 3074ms",3074
+detection,Please run vehicle detection on c102 with required_latency: 3774ms,3774
+detection,"Detect vehicles in the c102 traffic scene, required_latency: 2369ms",2369
+detection,"Detect vehicles in camera c102 and return JSON results, required_latency: 2369ms",2369
+detection,"Recognize and localize vehicles in c102, required_latency: 3819ms",3819
+detection,Detect vehicles for camera c102; required_latency: 3170ms,3170
+detection,"Please detect traffic participants in c102, required_latency: 2180ms",2180
+detection,"Help me detect all vehicles in camera c102, required_latency: 2990ms",2990
+detection,"Pick out vehicles in the c102 footage, required_latency: 2185ms",2185
+detection,"Please detect vehicles in c102, required_latency: 2183ms",2183
+detection,"Detect vehicles in c102 and return their bounding boxes and scores, required_latency: 2750ms",2750
+detection,"Help me find vehicles in c102 quickly, required_latency: 1025ms",1025
+detection,"Find vehicles in c102 frames and return detections, required_latency: 1176ms",1176
+detection,"Locate vehicles captured by c102 and return their boxes, required_latency: 2106ms",2106
+detection,"Detect all road vehicles in c102, required_latency: 1746ms",1746
+detection,Find vehicles in c102 with required latency 2807ms,2807
+detection,"Identify the vehicles in camera c102 and draw boxes, required_latency: 1830ms",1830
+detection,"Detect vehicles from the c102 camera stream, required_latency: 1426ms",1426
+detection,Detect vehicles in camera c102 with required_latency: 3729ms,3729
+detection,"Detect vehicles in c102 and report bounding boxes per frame, required_latency: 2375ms",2375
+detection,Run detection for vehicles in c102 with latency limit 2610ms,2610
+detection,"Find vehicle bboxes in c102 and attach confidence scores, required_latency: 1416ms",1416
+detection,"Find all vehicles in c102, required_latency: 2120ms",2120
+detection,"Can you detect all vehicles in c102, required_latency: 2645ms",2645
+detection,"Run detection on c102 to capture all vehicle instances, required_latency: 1635ms",1635
+detection,"Detect vehicles in c102 and provide per-frame detections, required_latency: 2857ms",2857
+detection,"Highlight all cars, buses, and trucks in camera c102, required_latency: 2075ms",2075
+detection,"Find and box all vehicles from camera c102, required_latency: 2323ms",2323
+detection,"Run an object detector to find vehicles in c102, required_latency: 2075ms",2075
+detection,"Get me the vehicle detections for camera c102, required_latency: 4038ms",4038
+detection,"Detect vehicles in c102 and include confidence values, required_latency: 2545ms",2545
+detection,"Find cars and trucks in camera c102, required_latency: 1710ms",1710
+detection,"Detect vehicles in c102 and return their bbox coordinates for each frame, required_latency: 3214ms",3214
+detection,"Find all vehicles on the road in the c102 feed, required_latency: 1579ms",1579
+detection,"Detect vehicles in c102, required_latency: 2723ms",2723
+detection,"Spot and box all vehicles in camera c102, required_latency: 988ms",988
+detection,"Find road users (vehicles) in camera c102, required_latency: 1493ms",1493
+detection,"Detect vehicles at the intersection in camera c102, required_latency: 2713ms",2713
+detection,"Detect all vehicles in camera c102, required_latency: 3147ms",3147
+detection,"Perform vehicle detection on c102 video, required_latency: 2693ms",2693
+detection,"Detect road users in c102 and output bounding boxes, required_latency: 2463ms",2463
+detection,"Please find vehicles in camera c102 and output bounding boxes, required_latency: 2315ms",2315
+detection,"Detect vehicles in c102, required_latency: 1373ms",1373
+detection,"Extract vehicle bounding boxes from camera c102, required_latency: 1980ms",1980
+detection,"Locate all vehicles in c102 and give me their coordinates, required_latency: 2187ms",2187
+detection,"Show me where the vehicles are in camera c102, required_latency: 3402ms",3402
+detection,"Locate vehicles appearing in c102, required_latency: 2831ms",2831
+detection,"Find all vehicle in c102, required_latency: 1146ms",1146

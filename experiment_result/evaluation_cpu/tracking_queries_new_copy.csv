@@ -1,0 +1,51 @@
+task,query,required_latency
+tracking,"Can you follow vehicles across frames in the c102 stream and return per-object trajectories, required_latency: 3235ms",3235
+tracking,"Help me track vehicles in the c102 stream and report when vehicles enter or leave, required_latency: 2727ms",2727
+tracking,"Help me maintain IDs for all vehicles in the c102 stream over time, required_latency: 3356ms",3356
+tracking,"I'd like you to monitor vehicles in the c102 stream and return tracklets with IDs, required_latency: 4056ms",4056
+tracking,"Kindly assign consistent IDs to all vehicles in the c102 stream across frames, required_latency: 2651ms",2651
+tracking,"Could you trace the movement of vehicles from camera c102 and return per-object trajectories, required_latency: 2651ms",2651
+tracking,"I want to assign consistent IDs to vehicles in camera c102 and keep a stable ID for each vehicle, required_latency: 4101ms",4101
+tracking,"Kindly follow all vehicles in the c102 stream and output track IDs for each frame, required_latency: 3452ms",3452
+tracking,"Need you to monitor road vehicles in c102 over time, required_latency: 2462ms",2462
+tracking,"I'd like you to trace the movement of vehicles in camera c102 over time, required_latency: 3272ms",3272
+tracking,"Need you to keep track of road vehicles from camera c102 and return tracklets with IDs, required_latency: 2467ms",2467
+tracking,"Please generate trajectories for vehicles in the c102 stream and report when vehicles enter or leave, required_latency: 2465ms",2465
+tracking,"I want to trace the movement of all vehicles in camera c102 and report when vehicles enter or leave, required_latency: 3032ms",3032
+tracking,"Need you to track all vehicles in the c102 video with consistent identities from frame to frame, required_latency: 1307ms",1307
+tracking,"Assist me to generate trajectories for vehicles across frames from camera c102 with consistent identities from frame to frame, required_latency: 1458ms",1458
+tracking,"Kindly trace the movement of all vehicles in the c102 stream and return per-object trajectories, required_latency: 2388ms",2388
+tracking,"Need you to track traffic vehicles in the c102 stream, required_latency: 2028ms",2028
+tracking,"Kindly generate trajectories for vehicles in c102 with consistent identities from frame to frame, required_latency: 3089ms",3089
+tracking,"I'd like you to generate trajectories for each vehicle in the scene from the c102 feed over time, required_latency: 2112ms",2112
+tracking,"Please help me monitor vehicles in the c102 stream and report when vehicles enter or leave, required_latency: 1708ms",1708
+tracking,"Keep track of vehicles across frames from camera c102 and report when vehicles enter or leave, required_latency: 4011ms",4011
+tracking,"Kindly maintain IDs for traffic vehicles in c102 and return per-object trajectories, required_latency: 2657ms",2657
+tracking,"I want to trace the movement of each vehicle in the scene in camera c102 with consistent identities from frame to frame, required_latency: 2892ms",2892
+tracking,"Need you to track vehicles from camera c102 and return tracklets with IDs, required_latency: 1698ms",1698
+tracking,"Assist me to track road vehicles from camera c102 and keep a stable ID for each vehicle, required_latency: 2402ms",2402
+tracking,"Assist me to keep track of each vehicle in the scene in the c102 stream and report when vehicles enter or leave, required_latency: 2927ms",2927
+tracking,"Need you to assign consistent IDs to vehicles in each frame from the c102 feed, required_latency: 1917ms",1917
+tracking,"Please help me assign consistent IDs to traffic vehicles in camera c102 and report when vehicles enter or leave, required_latency: 3139ms",3139
+tracking,"I'd like you to trace the movement of all vehicles in camera c102 and report when vehicles enter or leave, required_latency: 2357ms",2357
+tracking,"Maintain IDs for each vehicle in the scene in the c102 video and return tracklets with IDs, required_latency: 2605ms",2605
+tracking,"Can you monitor each vehicle in the scene in c102 over time, required_latency: 2357ms",2357
+tracking,"Could you generate trajectories for all vehicles in the c102 stream and return per-object trajectories, required_latency: 4320ms",4320
+tracking,"Please help me trace the movement of vehicles in the c102 stream and keep a stable ID for each vehicle, required_latency: 2827ms",2827
+tracking,"Follow each vehicle in the scene in c102 over time, required_latency: 1992ms",1992
+tracking,"Please monitor each vehicle in the scene in the c102 stream and return tracklets with IDs, required_latency: 3496ms",3496
+tracking,"I'd like you to generate trajectories for all vehicles in the c102 stream with consistent identities from frame to frame, required_latency: 1861ms",1861
+tracking,"Kindly trace the movement of vehicles in the c102 stream and output track IDs for each frame, required_latency: 3005ms",3005
+tracking,"Kindly track vehicles in each frame in camera c102 and report when vehicles enter or leave, required_latency: 1270ms",1270
+tracking,"Assist me to generate trajectories for all vehicles from the c102 feed, required_latency: 1775ms",1775
+tracking,"Need you to trace the movement of traffic vehicles from the c102 feed over time, required_latency: 2995ms",2995
+tracking,"I want to trace the movement of vehicles in each frame in c102, required_latency: 3429ms",3429
+tracking,"Please follow vehicles in each frame in camera c102 with consistent identities from frame to frame, required_latency: 2975ms",2975
+tracking,"Please maintain IDs for vehicles across frames in camera c102 and report when vehicles enter or leave, required_latency: 2745ms",2745
+tracking,"Could you monitor vehicles across frames in camera c102 with consistent identities from frame to frame, required_latency: 2597ms",2597
+tracking,"Please assign consistent IDs to vehicles in each frame from the c102 feed across frames, required_latency: 1655ms",1655
+tracking,"I'd like you to monitor vehicles in each frame in the c102 video across frames, required_latency: 2262ms",2262
+tracking,"Can you maintain IDs for road vehicles from camera c102, required_latency: 2469ms",2469
+tracking,"Need you to follow road vehicles in the c102 stream and return tracklets with IDs, required_latency: 3684ms",3684
+tracking,"Need you to maintain IDs for vehicles in each frame from camera c102 and return per-object trajectories, required_latency: 3113ms",3113
+tracking,"Kindly maintain IDs for all vehicles in c102 across frames, required_latency: 1428ms",1428

@@ -1,0 +1,11 @@
+task,query,required_latency
+ocr,"Help me extract license plates from the c102 feed and highlight detected plates, required_latency: 85ms",85
+ocr,"Could you recognize number plates in the c102 stream, required_latency: 100ms",100
+ocr,"Please help me extract plate numbers from the c102 feed and save recognized plate strings, required_latency: 85ms",85
+ocr,"Kindly extract plate characters from camera c102 and provide bounding boxes and text, required_latency: 95ms",95
+ocr,"Please read license plate text in camera c102 and highlight detected plates, required_latency: 75ms",75
+ocr,"Can you capture number plates from camera c102 and output recognized text, required_latency: 90ms",90
+ocr,"Extract license plates in camera c102, required_latency:70ms",70
+ocr,"Help me capture vehicle license plates in the c102 video and log plate text results, required_latency: 78ms",78
+ocr,"Please capture number plates in c102 and highlight detected plates, required_latency: 71ms",71
+ocr,"Need you to read license plate text in the c102 video and provide bounding boxes and text, required_latency: 70ms",70

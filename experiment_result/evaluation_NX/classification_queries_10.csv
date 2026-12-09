@@ -1,0 +1,11 @@
+task_type,query,required_latency
+classification,"Can you check if an electric vehicle is present in the camera c102 over the next 14 minutes, required latency: 75ms",75
+classification,"Help me classify all vehicles in c102 and include the class name for each vehicle, required_latency: 75ms",75
+classification,"I’d like to know the categories all vehicles in the camera c102,  required latency: 75ms",75
+classification,"Identify whether a motorcycle appears in the camera c102 in the next 3 minutes, required latency: 76ms",76
+classification,"Let me know if a hybrid car is present in the camera c102 in the next 7 minutes, required latency: 79ms",79
+classification,"Verify whether an SUV appears in the camera c102 in the next 3 minutes, required latency: 82ms",82
+classification,"Could you assign categories to traffic vehicles in c102 and report the category of each vehicle, required_latency: 79ms",79
+classification,"Help me label vehicles in the scene in the c102 stream and report the category of each vehicle, required_latency: 75ms",75
+classification,"Please return class labels for vehicles in the scene from camera c102, required_latency: 75ms",75
+classification,"Help me categorize road vehicles from the c102 feed and report the category of each vehicle, required_latency: 75ms",75

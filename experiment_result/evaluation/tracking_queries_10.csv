@@ -1,0 +1,11 @@
+task,query
+tracking,"Need you to track all vehicles in the c102 video with consistent identities from frame to frame, required_latency: 225 ms"
+tracking,"Need you to trace the movement of traffic vehicles from the c102 feed over time, required_latency: 69 ms"
+tracking,"Can you monitor each vehicle in the scene in c102 over time, required_latency: 74 ms"
+tracking,"I'd like you to monitor vehicles in each frame in the c102 video across frames, required_latency: 111 ms"
+tracking,"Kindly generate trajectories for vehicles in c102 with consistent identities from frame to frame, required_latency: 227 ms"
+tracking,"Need you to maintain IDs for vehicles in each frame from camera c102 and return per-object trajectories, required_latency: 104 ms"
+tracking,"Need you to assign consistent IDs to vehicles in each frame from the c102 feed, required_latency: 150 ms"
+tracking,"Assist me to keep track of each vehicle in the scene in the c102 stream and report when vehicles enter or leave, required_latency: 139 ms"
+tracking,"Please help me trace the movement of vehicles in the c102 stream and keep a stable ID for each vehicle, required_latency: 55 ms"
+tracking,"Please help me monitor vehicles in the c102 stream and report when vehicles enter or leave, required_latency: 250 ms"

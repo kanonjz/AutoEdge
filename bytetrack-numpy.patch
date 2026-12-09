@@ -1,0 +1,34 @@
+diff --git a/yolox/tracker/byte_tracker.py b/yolox/tracker/byte_tracker.py
+index 2d00459..f0d033c 100644
+--- a/yolox/tracker/byte_tracker.py
++++ b/yolox/tracker/byte_tracker.py
+@@ -15,7 +15,7 @@ class STrack(BaseTrack):
+     def __init__(self, tlwh, score):
+ 
+         # wait activate
+-        self._tlwh = np.asarray(tlwh, dtype=np.float)
++        self._tlwh = np.asarray(tlwh, dtype=float)
+         self.kalman_filter = None
+         self.mean, self.covariance = None, None
+         self.is_activated = False
+diff --git a/yolox/tracker/matching.py b/yolox/tracker/matching.py
+index d36a6cf..66c4057 100644
+--- a/yolox/tracker/matching.py
++++ b/yolox/tracker/matching.py
+@@ -58,13 +58,13 @@ def ious(atlbrs, btlbrs):
+ 
+     :rtype ious np.ndarray
+     """
+-    ious = np.zeros((len(atlbrs), len(btlbrs)), dtype=np.float)
++    ious = np.zeros((len(atlbrs), len(btlbrs)), dtype=float)
+     if ious.size == 0:
+         return ious
+ 
+     ious = bbox_ious(
+-        np.ascontiguousarray(atlbrs, dtype=np.float),
+-        np.ascontiguousarray(btlbrs, dtype=np.float)
++        np.ascontiguousarray(atlbrs, dtype=float),
++        np.ascontiguousarray(btlbrs, dtype=float)
+     )
+ 
+     return ious

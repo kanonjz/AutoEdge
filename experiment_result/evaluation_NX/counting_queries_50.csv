@@ -1,0 +1,51 @@
+task,query,required_latency
+counting,"Assist me to provide counts for vehicles on the road in c102 and output counts per frame, required_latency: 46ms",46
+counting,"Count cars, buses, and trucks in camera c102 and return frame-level counts, required_latency: 40ms",40
+counting,"Could you count vehicles in each frame from camera c102 and give me the count for each frame, required_latency: 47ms",47
+counting,"Need you to compute the number of vehicles in c102 for every frame, required_latency: 56ms",56
+counting,"Can you compute the number of vehicles in the c102 video for every frame, required_latency: 39ms",39
+counting,"I'd like you to compute the number of vehicles on the road from the c102 feed and return frame-level counts, required_latency: 39ms",39
+counting,"Could you count vehicles in the scene from the c102 feed, required_latency: 57ms",57
+counting,"I'd like you to give me the total number of road vehicles in the c102 video and output counts per frame, required_latency: 49ms",49
+counting,"Could you provide counts for traffic vehicles in c102 and summarize the total, required_latency: 36ms",36
+counting,"Can you count vehicles in each frame in c102, required_latency: 46ms",46
+counting,"Help me give me the total number of vehicles in each frame in the c102 video, required_latency: 36ms",36
+counting,"Please calculate how many vehicles in c102 and summarize the total, required_latency: 36ms",36
+counting,"I'd like you to provide counts for vehicles in the scene in camera c102 and return frame-level counts, required_latency: 43ms",43
+counting,"I want to output the number of vehicles from the c102 feed and output counts per frame, required_latency: 35ms",35
+counting,"Could you return the count of vehicles in camera c102, required_latency: 35ms",35
+counting,"Need you to return the count of vehicles in camera c102 for every frame, required_latency: 35ms",35
+counting,"Can you provide counts for vehicles on the road in the c102 video per frame, required_latency: 35ms",35
+counting,"Please count vehicles in each frame from the c102 feed and give me the count for each frame, required_latency: 44ms",44
+counting,"Return the count of vehicles on the road from camera c102 for every frame, required_latency: 35ms",35
+counting,"Return the count of cars, buses, and trucks in the c102 video, required_latency: 35ms",35
+counting,"Please help me provide counts for vehicles in the scene in c102, required_latency: 56ms",56
+counting,"Help me compute the number of vehicles in the scene in the c102 video and output counts per frame, required_latency: 39ms",39
+counting,"Could you provide counts for vehicles in c102, required_latency: 42ms",42
+counting,"I'd like you to give me the total number of traffic vehicles from camera c102 for every frame, required_latency: 35ms",35
+counting,"Need you to compute the number of vehicles in each frame from the c102 feed per frame, required_latency: 36ms",36
+counting,"Assist me to give me the total number of vehicles in the c102 stream, required_latency: 42ms",42
+counting,"Can you count cars, buses, and trucks in c102 and return frame-level counts, required_latency: 35ms",35
+counting,"Can you provide counts for vehicles in each frame from the c102 feed, required_latency: 45ms",45
+counting,"Assist me to calculate how many vehicles from camera c102 and output counts per frame, required_latency: 35ms",35
+counting,"Assist me to calculate how many vehicles on the road from camera c102 per frame, required_latency: 38ms",38
+counting,"Help me return the count of cars, buses, and trucks in c102 and give me the count for each frame, required_latency: 35ms",35
+counting,"Assist me to output the number of traffic vehicles from camera c102 per frame, required_latency: 60ms",60
+counting,"Could you calculate how many cars, buses, and trucks from the c102 feed and summarize the total, required_latency: 41ms",41
+counting,"Please compute the number of cars, buses, and trucks in c102 and output counts per frame, required_latency: 35ms",35
+counting,"I want to output the number of vehicles in the scene in c102 and give me the count for each frame, required_latency: 49ms",49
+counting,"Need you to give me the total number of traffic vehicles in c102 and output counts per frame, required_latency: 35ms",35
+counting,"Please help me compute the number of vehicles in the c102 stream for every frame, required_latency: 43ms",43
+counting,"Help me give me the total number of road vehicles in c102 per frame, required_latency: 35ms",35
+counting,"Assist me to give me the total number of vehicles in camera c102 and output counts per frame, required_latency: 35ms",35
+counting,"Assist me to compute the number of road vehicles in camera c102 and summarize the total, required_latency: 43ms",43
+counting,"Could you output the number of vehicles in each frame from camera c102 and give me the count for each frame, required_latency: 48ms",48
+counting,"Help me compute the number of vehicles in the scene in camera c102 and output counts per frame, required_latency: 43ms",43
+counting,"Help me count vehicles from camera c102 per frame, required_latency: 40ms",40
+counting,"Help me provide counts for cars, buses, and trucks from camera c102, required_latency: 38ms",38
+counting,"Need you to compute the number of vehicles in c102 and summarize the total, required_latency: 35ms",35
+counting,"Can you compute the number of road vehicles in c102, required_latency: 35ms",35
+counting,"Please help me output the number of road vehicles from camera c102 and return frame-level counts, required_latency: 36ms",36
+counting,"Kindly compute the number of vehicles in each frame from the c102 feed and give me the count for each frame, required_latency: 52ms",52
+counting,"Help me compute numbers for road users in the c102 video, required_latency: 44ms",44
+counting,"Can you output the number of traffic vehicles in camera c102 and summarize the total, required_latency: 35ms",35

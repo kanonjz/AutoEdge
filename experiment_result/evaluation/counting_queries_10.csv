@@ -1,0 +1,11 @@
+task,query
+counting,"I want to output the number of vehicles from the c102 feed and output counts per frame, required_latency: 95 ms"
+counting,"Assist me to compute the number of road vehicles in camera c102 and summarize the total, required_latency: 57 ms"
+counting,"Help me return the count of cars, buses, and trucks in c102 and give me the count for each frame, required_latency: 47 ms"
+counting,"Can you compute the number of road vehicles in c102, required_latency: 81 ms"
+counting,"Please count vehicles in each frame from the c102 feed and give me the count for each frame, required_latency: 113 ms"
+counting,"Help me compute numbers for road users in the c102 video, required_latency: 81 ms"
+counting,"Can you count cars, buses, and trucks in c102 and return frame-level counts, required_latency: 102 ms"
+counting,"Assist me to give me the total number of vehicles in the c102 stream, required_latency: 88 ms"
+counting,"Could you calculate how many cars, buses, and trucks from the c102 feed and summarize the total, required_latency: 102 ms"
+counting,"Return the count of cars, buses, and trucks in the c102 video, required_latency: 137 ms"

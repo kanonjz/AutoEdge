@@ -1,0 +1,11 @@
+task,query
+detection,"Help me find vehicles in c102 quickly, required_latency: 107 ms"
+detection,"Detect vehicles at the intersection in camera c102, required_latency: 97 ms"
+detection,"Run an object detector to find vehicles in c102, required_latency: 88 ms"
+detection,"Extract vehicle bounding boxes from camera c102, required_latency: 142 ms"
+detection,Find vehicles in c102 with required latency 132 ms
+detection,"Locate vehicles appearing in c102, required_latency: 133 ms"
+detection,"Run detection on c102 to capture all vehicle instances, required_latency: 92 ms"
+detection,"Can you detect all vehicles in c102, required_latency: 100 ms"
+detection,"Detect vehicles in c102 and include confidence values, required_latency: 164 ms"
+detection,"Detect vehicles from the c102 camera stream, required_latency: 114 ms"

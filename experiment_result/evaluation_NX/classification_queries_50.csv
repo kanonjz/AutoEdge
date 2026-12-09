@@ -1,0 +1,51 @@
+task_type,query,required_latency
+classification,"Classify the vehicles on the road in c102,  required latency: 81ms",81
+classification,"Could you categorize road vehicles in c102, required latency: 76ms",76
+classification,"Verify whether an SUV appears in the camera c102 in the next 3 minutes, required latency: 82ms",82
+classification,"Please classify cars, buses, and trucks in the c102 stream and report the category of each vehicle, required latency: 89ms",89
+classification,"Assist me to label all vehicles in c102 and include the class name for each vehicle, required latency: 75ms",75
+classification,"Classify all cars appeared in the camera c102, required latency: 75ms",75
+classification,"Could you assign categories to road vehicles from camera c102 and output category names, required_latency: 90ms",90
+classification,"Please help me categorize vehicles in each frame in the c102 stream and provide per-frame type results, required_latency: 83ms",83
+classification,"Could you classify vehicles in the feed from the c102 feed and summarize the category distribution, required_latency: 75ms",75
+classification,"Help me give the types of vehicles on the road in c102 and output category names, required_latency: 81ms",81
+classification,"Identify whether an electric vehicle appears in the camera c102 in the next 8 minutes, required latency: 75ms",75
+classification,"Could you categorize vehicles in the scene in camera c102 and return type names, required_latency: 75ms",75
+classification,"Could you assign categories to traffic vehicles in c102 and report the category of each vehicle, required_latency: 79ms",79
+classification,"Please return class labels for vehicles in each frame from the c102 feed and include the class name for each vehicle, required_latency: 75ms",75
+classification,"Help me confirm if a hybrid car appears in the camera c102 in the next 15 minutes, required latency: 75ms",75
+classification,"Help me classify all vehicles in c102 and include the class name for each vehicle, required_latency: 75ms",75
+classification,"Can you categorize cars, buses, and trucks in the c102 video, required_latency: 75ms",75
+classification,"Classify all vehicles show up in the camera c102 in the next 5 minutes, required latency: 80ms",80
+classification,"Verify whether a government vehicle appears in the camera c102 within the next 9 minutes, required latency: 75ms",75
+classification,"Assist me to produce type labels for road vehicles in camera c102 and summarize the category distribution, required_latency: 75ms",75
+classification,"Kindly provide categories for cars, buses, and trucks in the c102 footage and summarize the category distribution, required_latency: 89ms",89
+classification,"Determine whether a commercial truck appears in the camera c102 in the next 12 minutes, required latency: 75ms",75
+classification,"Can you assign categories to vehicles in the scene in the c102 video and summarize the category distribution, required_latency: 78ms",78
+classification,"Help me categorize road vehicles from the c102 feed and report the category of each vehicle, required_latency: 75ms",75
+classification,"Please return class labels for vehicles in the scene from camera c102, required_latency: 75ms",75
+classification,"Help me give the types of all vehicles in the c102, required latency: 78ms",78
+classification,"Identify whether a school bus appears in the camera c102 in the next 10 minutes, required latency: 75ms",75
+classification,"Classify all vehicles appeared in the camera c102, required latency: 80ms",80
+classification,"I’d like to verify whether a limousine appears in the camera c102 within the next 9 minutes, required latency: 75ms",75
+classification,"Check if a sports car can be seen in the camera c102 in the next 7 minutes, required latency: 75ms",75
+classification,"Please produce type labels for vehicles in the c102 stream and output category names, required_latency: 75ms",75
+classification,"I need to know whether a minibus shows up in the camera c102 in the next 12 minutes, required latency: 92ms",92
+classification,"Could you categorize vehicles on the road in the c102 stream and include the class name for each vehicle, required_latency: 77ms",77
+classification,"Assist me to give the types of cars, buses, and trucks in the c102 video and give me a list of types, required_latency: 75ms",75
+classification,"Verify whether a bus appears in the camera c102 in the next 15 minutes, required latency: 84ms",84
+classification,"Can you check if an electric vehicle is present in the camera c102 over the next 14 minutes, required latency: 75ms",75
+classification,"Please help me categorize vehicles in the scene from the c102 feed and include the class name for each vehicle, required_latency: 79ms",79
+classification,"Determine whether a construction vehicle appears in the camera c102 in the next 5 minutes, required latency: 75ms",75
+classification,"Help me label vehicles in the scene in the c102 stream and report the category of each vehicle, required_latency: 75ms",75
+classification,"Let me know if a hybrid car is present in the camera c102 in the next 7 minutes, required latency: 79ms",79
+classification,"Please return class labels for vehicles in each frame in the c102 footage and report the category of each vehicle, required_latency: 83ms",83
+classification,"Could you produce type labels for vehicles in the scene from camera c102 and give me a list of types, required_latency: 78ms",78
+classification,"Identify whether a motorcycle appears in the camera c102 in the next 3 minutes, required latency: 76ms",76
+classification,"Please classify vehicles in the camera c102, required latency: 75ms",75
+classification,"I’d like to know the categories all vehicles in the camera c102,  required latency: 75ms",75
+classification,"Check if a taxi can be seen in the camera c102 over the next 14 minutes, required latency: 75ms",75
+classification,"Help me classify vehicles on the road in the c102 stream and output category names, required_latency: 75ms",75
+classification,"Assist me to categorise all vehicles show up in the camera c102 in the next 5 minutes, required latency: 85ms",85
+classification,"Can you return class labels for traffic vehicles from the c102 feed and report the category of each vehicle, required_latency: 80ms",80
+classification,"Classify all vehicles show up in the camera c102 in the next 7 minutes, required latency: 75ms",75

@@ -1,0 +1,11 @@
+task,query,required_latency
+helmet_detection,"Kindly find riders without helmets from the c102 feed and return violation cases, required_latency: 120ms",120
+helmet_detection,"I'd like you to check riders without helmets in c102 and return per-frame helmet status, required_latency: 112ms",112
+helmet_detection,"Could you identify helmets in the c102 video and return violation cases, required_latency: 115ms",115
+helmet_detection,"Could you spot riders without helmets from the c102 feed and highlight non-compliant riders, required_latency: 109ms",109
+helmet_detection,"Please monitor helmets in c102 and output bounding boxes for violations, required_latency: 109ms",109
+helmet_detection,"Can you find motorcyclists wearing helmets from camera c102 and highlight non-compliant riders, required_latency: 117ms",117
+helmet_detection,"Assist me to detect riders without helmets in the c102 video, required_latency: 109ms",109
+helmet_detection,"Need you to identify helmet violations from camera c102 and report compliance results, required_latency: 136ms",136
+helmet_detection,"Assist me to identify helmets in camera c102, required_latency: 111ms",111
+helmet_detection,"Kindly spot motorcyclists wearing helmets in c102 and highlight non-compliant riders, required_latency: 112ms",112
