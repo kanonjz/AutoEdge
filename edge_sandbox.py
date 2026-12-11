@@ -140,12 +140,21 @@ def _quote(value: object) -> str:
     return shlex.quote(str(value))
 
 
-def _run(ssh, command: str, *, timeout: Optional[int] = None):
+def _run(
+    ssh, command: str, *, timeout: Optional[int] = None, stream_stdout: bool = False
+):
     _, stdout, stderr = ssh.exec_command(command, timeout=timeout)
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        out_future = pool.submit(stdout.read)
+    with ThreadPoolExecutor(max_workers=1) as pool:
         err_future = pool.submit(stderr.read)
-        out = out_future.result().decode("utf-8", errors="replace")
+        try:
+            if stream_stdout:
+                for line in stdout:
+                    print(line, end="", flush=True)
+                out = ""
+            else:
+                out = stdout.read().decode("utf-8", errors="replace")
+        finally:
+            stdout.close()
         err = err_future.result().decode("utf-8", errors="replace")
     return stdout.channel.recv_exit_status(), out, err
 
@@ -429,7 +438,10 @@ def _cleanup(
 
 
 def send_to_jetson(
-    code: str, config: Optional[JetsonSandboxConfig] = None
+    code: str,
+    config: Optional[JetsonSandboxConfig] = None,
+    *,
+    stream_stdout: bool = False,
 ) -> SandboxResult:
     if not isinstance(code, str) or not code.strip():
         raise ValueError("Generated Python code must be a non-empty string")
@@ -485,9 +497,10 @@ def send_to_jetson(
                 exit_code, stdout_text, stderr_text = _run(
                     ssh,
                     f"timeout --signal=KILL {_quote(str(config.timeout_seconds) + 's')} "
-                    f"docker exec {_quote(name)} python3 -I "
+                    f"docker exec {_quote(name)} python3 -I -u "
                     f"/workspace/generated_task.py",
                     timeout=config.timeout_seconds + 30,
+                    stream_stdout=stream_stdout,
                 )
             finally:
                 stop.set()
