@@ -1,0 +1,7 @@
+ipykernel
+jupyterlab
+numpy
+openai
+pandas
+paramiko
+scp
