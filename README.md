@@ -98,7 +98,6 @@ If you find AutoEdge useful in your research, please cite our [IEEE TMC paper](h
   title   = {AutoEdge: Towards Full-Lifecycle Agentic Deployment of Edge Video Analytics},
   journal = {IEEE Transactions on Mobile Computing},
   year    = {2026},
-  pages   = {1--17},
   doi     = {10.1109/TMC.2026.3753462}
 }
 ```
