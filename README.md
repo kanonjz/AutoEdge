@@ -1,5 +1,17 @@
 <h1 align="center">AutoEdge</h1>
 
+<p align="center">
+  <a href="#Guidance">
+    <img alt="Documentation" src="https://img.shields.io/badge/Docs-Guides-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white">
+  </a>
+  <a href="https://kanonjz.github.io/academic/share/AutoEdge-tmc26.pdf">
+    <img alt="Paper" src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white">
+  </a>
+  <a href="./LICENSE">
+    <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge">
+  </a>
+</p>
+
 AutoEdge automates the deployment of single- and multi-stage video analytics pipelines from natural-language requests. It uses device-specific latency profiles to select models, validates generated code in a sandbox, and adapts the pipeline using runtime inference latency. Supported tasks include detection, classification, counting, tracking, helmet detection, and license plate recognition.
 
 The paper evaluates AutoEdge on **NVIDIA Jetson devices and Raspberry Pi 5**, spanning GPU-accelerated and CPU-only deployments. It reports a **41% improvement in deployment success rate** over existing LLM-based baselines while meeting latency service-level objectives on successful deployments. In the Jetson evaluation, AutoEdge achieved **96% end-to-end success** across queries and **86% success** on license plate recognition.
@@ -75,3 +87,22 @@ python -m pip install -r pipeline/requirements.txt
 Follow [Preparation](docs/README-preparation.md) to set up your Jetson, then run the [short sandbox test](docs/README-configuration.md#2-run-a-short-sandbox-test) in `pipeline/agent_api.ipynb`. A successful test runs up to five frames and saves `pipeline/edge_task.py`.
 
 Once the test passes, see [Running](docs/README-running.md) to start a live query or evaluate a CSV.
+
+## Citation
+
+If you find AutoEdge useful in your research, please cite our [IEEE TMC paper](https://doi.ieeecomputersociety.org/10.1109/TMC.2026.3753462):
+
+```bibtex
+@article{li2026autoedge,
+  author  = {Li, Jingzong and Zhang, Caoxi and Yang, Huanqi and Liu, Hai and Xu, Hong and Xing, Guoliang},
+  title   = {AutoEdge: Towards Full-Lifecycle Agentic Deployment of Edge Video Analytics},
+  journal = {IEEE Transactions on Mobile Computing},
+  year    = {2026},
+  pages   = {1--17},
+  doi     = {10.1109/TMC.2026.3753462}
+}
+```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
