@@ -14,7 +14,7 @@
 
 AutoEdge automates the deployment of single- and multi-stage video analytics pipelines from natural-language requests. It uses device-specific latency profiles to select models, validates generated code in a sandbox, and adapts the pipeline using runtime inference latency. Supported tasks include detection, classification, counting, tracking, helmet detection, and license plate recognition.
 
-The paper evaluates AutoEdge on **NVIDIA Jetson devices and Raspberry Pi 5**, spanning GPU-accelerated and CPU-only deployments. It reports a **41% improvement in deployment success rate** over existing LLM-based baselines while meeting latency service-level objectives on successful deployments. In the Jetson evaluation, AutoEdge achieved **96% end-to-end success** across queries and **86% success** on license plate recognition.
+The paper evaluates AutoEdge on **NVIDIA Jetson devices and Raspberry Pi 5**, spanning GPU-accelerated and CPU-only deployments. It reports a **41% improvement in deployment success rate** over existing LLM-based baselines while meeting latency service-level objectives (SLOs) on successful deployments. In the Jetson evaluation, AutoEdge achieved **96% end-to-end success** across queries.
 
 ## System Overview
 
@@ -22,7 +22,11 @@ The paper evaluates AutoEdge on **NVIDIA Jetson devices and Raspberry Pi 5**, sp
   <img src="docs/assets/system_architecture.png" width="100%">
 </p>
 
-The notebook probes the Jetson, ranks model combinations using recorded latency profiles, and generates the Python for each stage. It validates each stage together with its predecessors in a Docker sandbox on up to five frames. Once all stages pass, it saves `edge_task.py` and the main workflow runs that script directly on the Jetson host, streaming per-frame results and latency back to the notebook.
+Suppose an operator issues a natural-language query to AutoEdge—for example, requesting vehicle detection on a specific camera stream with a 100 ms end-to-end latency SLO. AutoEdge turns this query into a real-world deployment through three core components:
+
+1. **Intelligent Query Planner.** Interprets user intent and derives a concrete execution plan tailored to the constraints of the target edge device.
+2. **Multi-Agent Code Generator.** Executes the plan by coordinating specialized agents to synthesize, validate, and iteratively refine deployment-ready code.
+3. **Adaptive Online Monitor.** Operates post-deployment, continuously tracking hardware resource variations to sustain compliance with application SLOs.
 
 ## Repository Layout
 
@@ -61,7 +65,6 @@ va-github-release/
 - **Stage-by-stage sandbox validation.** Tests each new stage together with the stages that already passed, using up to five frames in an isolated Docker container.
 - **Failure localization and repair.** Sends validation errors back to the agent responsible for the stage under test, then reruns the pipeline prefix with its revised code.
 - **Per-frame monitoring.** Streams model results, per-stage inference latency, rolling p95, and checkpoint changes as JSON records.
-- **Rule-based YOLO models switching.** Uses latency thresholds to switch between installed checkpoints while the pipeline runs.
 - **Hardware-aware replanning.** Rechecks the Jetson when p95 crosses the latency trigger and validates a replacement pipeline before restarting the live run.
 
 ## Guidance
