@@ -72,3 +72,5 @@ Run this from the AutoEdge repository root, or substitute the paths to your patc
 docker run --rm --runtime nvidia --entrypoint python3 autoedge-jetson:bytetrack \
   -I -c 'from yolox.tracker.byte_tracker import BYTETracker; print("ByteTrack import OK")'
 ```
+
+Continue to [Stage 2 — Configuration](README-configuration.md) for next step.
