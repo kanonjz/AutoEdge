@@ -2,7 +2,7 @@
 
 ## Hardware setup
 
-The paper's controller was a **MacBook Air with an Apple M4**, using the **GPT-4o mini API** for planning, code generation, and validation. The controller communicated with the Jetson devices over SSH. The paper's testbed used ngrok for remote access.
+The paper's controller was a **MacBook Air with an Apple M4**, using the **GPT-4o mini API** for planning, code generation, and validation. You can easily replace it with any other LLM of your choice. The controller communicated with the Jetson devices over SSH. The paper's testbed used ngrok for remote access.
 
 The Jetson testbed used **8 GB Jetson Orin Nano and Orin NX modules**, each with a 1,024-core NVIDIA Ampere GPU. The paper reports approximately 102 GB/s of memory bandwidth for the tested configurations. The table gives the clock frequencies used in the evaluation. [NVIDIA Jetson Orin specifications](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)
 
