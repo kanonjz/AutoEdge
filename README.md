@@ -31,7 +31,7 @@ Suppose an operator issues a natural-language query to AutoEdge—for example, r
 ## Repository Layout
 
 ```text
-va-github-release/
+AutoEdge-github-release/
 ├── pipeline/                                    # Runnable pipeline and profiling tools
 │   ├── requirements.txt                         # Controller Python dependencies
 │   ├── jetson-sandbox-packages.txt                # Recorded Jetson sandbox Python packages
@@ -50,7 +50,7 @@ va-github-release/
 │   ├── yolo11[nmx]-mot.pt                       # Motorcyclist detection weights
 │   ├── yolo11[nmx]-cls-hel.pt                   # Helmet classification weights
 │   └── yolo11[nmx]-plt.pt                       # License plate detection weights
-├── experiment_result/                           # Evaluation inputs and experiment outputs
+├── queries/                                     # Evaluation inputs and experiment outputs
 │   ├── evaluation/                              # Jetson Orin Nano evaluation inputs
 │   ├── evaluation_NX/                           # Jetson Orin NX evaluation inputs
 │   └── evaluation_cpu/                          # CPU-only evaluation inputs
