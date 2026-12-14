@@ -21,14 +21,14 @@ Run the notebook's `evaluate_csv()` definition cell, then call it from a separat
 
 ```python
 results_path = evaluate_csv(
-    "../experiment_result/evaluation/detection_queries_10.csv",
-    "../experiment_result/detection_trial_results.csv",
+    "../queries/evaluation/detection_queries_10.csv",
+    "../queries/detection_trial_results.csv",
     limit=1,
 )
 print(results_path)
 ```
 
-The bundled inputs are grouped by [Jetson Orin Nano](../experiment_result/evaluation/), [Jetson Orin NX](../experiment_result/evaluation_NX/), and [CPU-only](../experiment_result/evaluation_cpu/) experiments on the Orin Nano and Raspberry Pi 5. For a custom CSV, use a `query` column. Put the camera ID and latency target in each query. Optional `task_type` or `task` columns label the rows, and a numeric `required_latency` column supplies the SLO comparison target in milliseconds.
+The bundled inputs are grouped by [Jetson Orin Nano](../queries/evaluation/), [Jetson Orin NX](../queries/evaluation_NX/), and [CPU-only](../queries/evaluation_cpu/) experiments on the Orin Nano and Raspberry Pi 5. For a custom CSV, use a `query` column. Put the camera ID and latency target in each query. Optional `task_type` or `task` columns label the rows, and a numeric `required_latency` column supplies the SLO comparison target in milliseconds.
 
 To evaluate the whole file, omit `limit` and give the results file a fresh name. Existing results are protected from overwrite. The evaluator writes one row at a time and continues after a failed query.
 
